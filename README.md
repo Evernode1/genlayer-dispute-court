@@ -27,7 +27,7 @@ clock. No admin key can rule, edit, redirect, or seize funds.
 | | |
 | --- | --- |
 | Network | GenLayer Studionet (testnet) |
-| Contract address | **TBD** — to be filled in after deployment |
+| Contract address | `0xc794Bc6FEAFa7136f6EE09ceaf32ec040F1110b4` (Studionet; see `DEPLOYMENTS.md`) |
 | Contract source | `contract/dispute_court.py` (identical copy at the repository root: `dispute_court.py`) |
 | Constructor arguments | None |
 | Helper page | `dispute_court_helper.html` (static function list + Studio/explorer links) |
@@ -174,7 +174,7 @@ whenever the contract changes. The contract pins its runner on the first line
 (`# { "Depends": "py-genlayer:1jb45aa8ynh2a9c9xn3b7qqh8sm5q93hwfp7jqmwsfhh8jpz09h6" }`), uses GenVM-safe storage types only
 (`u256`, `TreeMap`, `Address`, `str`, `bool`), and has no dependencies and no
 constructor arguments, so Studio deployment is one paste. After deploying,
-update the **TBD** contract address above and in `dispute_court_helper.html`
+keep the contract address above, in `DEPLOYMENTS.md`, and in `dispute_court_helper.html` in sync
 (including the explorer link).
 
 ## Limitations
